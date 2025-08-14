@@ -79,7 +79,7 @@ while (len > 0 && isspace((unsigned char)file_acc[len - 1])) {
 int main(){
     int choice;
     while(1){
-        printf("\n1. Create Account\n2. List Accounts\n4.check balance3. Exit\nChoose: ");
+        printf("\n1. Create Account\n2. List Accounts\n3.check balance\n4. Exit\nChoose: ");
         scanf("%d",&choice);
 
         switch(choice){
@@ -91,4 +91,5 @@ int main(){
             default: printf("invalid choice");    
         }
     }
+
 }
